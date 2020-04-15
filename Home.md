@@ -12,7 +12,6 @@ FYI: These instructions are not yet totally complete, so proceed with caution.
 `cd lastpass-cli`
 #### Compile Source:
 `make`
-
-Install:
+#### Install:
 `sudo make install`
 
