@@ -16,15 +16,6 @@ FYI: These instructions are not yet totally complete, so proceed with caution.
 ### Install:
 `sudo make install`
 
-## Windows Powershell
-### Install Complier Dependencies
-`sudo apt-get install linux-headers-generic build-essential git dkms`
-### Clone repository to a local folder (assuming home folder for this example):
-`git clone https://github.com/wksmatthaniel/lastpass-cli`
-### Navigate to folder:
-`cd lastpass-cli`
-### Compile Source:
-`make`
-### Install:
-`sudo make install`
+## Windows Command Line
+Currently testing a method to compile and install on Windows.
 
