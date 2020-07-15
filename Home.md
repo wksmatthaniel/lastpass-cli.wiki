@@ -1,7 +1,6 @@
 Welcome to the lastpass-cli wiki modified by Matthaniel Cowell! This version of lastpass-cli fixes some things not yet fixed in the original version found here: https://github.com/lastpass/lastpass-cli
 
-Fixed in this version:
-
+Fixed in this version: <br>
 [Shared Folder Fix](https://github.com/lastpass/lastpass-cli/pull/507)
 
 # Installation
